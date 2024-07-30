@@ -4,6 +4,7 @@
 試す
 
 - [弓手Wiki「テクニック/罠」アクセス日 2024/07/30](http://hunter.rowiki.jp/index.php?%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF%2F%E7%BD%A0#k80f1843)
+- [弓手Wiki「ハンター/スキルR/トーキーボックス」アクセス日 2024/07/30](http://hunter.rowiki.jp/index.php?%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%2F%E3%82%B9%E3%82%AD%E3%83%ABR%2F%E3%83%88%E3%83%BC%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9)
 
 # 対BOSS戦術
 
