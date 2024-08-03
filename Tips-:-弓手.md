@@ -50,3 +50,28 @@ Con5あたりホークラッシュ発動率が1%増加する検証結果が報�
 [DPS 1.8M: エイム装備の上段をアルタイルへ換装](https://roratorio-hub.github.io/ratorio/ro4/m/calcx.html?cx1cy1wtHmnilUlttJO.4E00cz11003MfRwpVxarpCbcz12.41j1cz130030jTlDvGGcz14003YhTEHrmBxqeChm5cz15.4hK1cz16003OjUw9QDFA7CpDecz17003MjCgzrsSxrdfcz18.3-jAJm4whxbxhk4cz19003YhgcSvmcrppdrP8cz1a003YhTxnFBCtEABt9bcz1b.4hM7cz1c.4hOacA1Z_1127456b89a3cA128c0cC1.ecD1.e41Ifaaaaaaaa5cK102.bcM1.a7tkl1cR2.41K3cW10041cZ163)
 
 - [comet_star「自作ツールの宣伝も兼ねて・・・」](https://ro-mastodon.puyo.jp/@comet_star/112450473565201489)
+
+# 装備
+
+## アクセ
+
+### ケリュネイア
+
+サイズ無視が取れる貴重な装備です。
+他の選択肢は
+* 「エンチャ：欲動 + アクセ：森羅万象」
+* 「靴：再生＋エンチャ：熊」
+* 「鎧：無双の甲冑＋靴：貫」
+* 「ラーヴァレザー鎧＋肩＋靴」
+* 「C:ドレイク」
+* 「C:サインエレナ」
+* 「C:破損タナ」
+* 「上段：大型オークヒーロー」
+* 「上段：クイーン・アンズ」
+* 「鎧：ドレイクコート」
+* 「靴：スナイピン」
+* 「上段：+10★１無双の帽子」
+ですが現実的かつ実用的な選択肢は
+* 「エンチャ：欲動 + アクセ：森羅万象」
+* 「C:ドレイク」
+だと思います
