@@ -36,7 +36,17 @@ AP を貯める方法は以下の通りです。
 
 ## ホークラッシュ
 
+オートスペルで発動するので精神衝撃耐性が取れない場合に有効です。
+
 Con5あたりホークラッシュ発動率が1%増加する検証結果が報告されています。
 この報告結果からスキルLv5の基本発動率は15%と見受けられます。
+
+アルタイルハットはホークラッシュ特化装備ですが単体では性能を発揮しきれないようです。
+無念無想を中心としてCRIダメージUPの装備で固める必要があります。
+それが出来ない場合はエイムやゲイルを軸に組み立てたほうが分かりやすく、また汎用性もあるように思えます
+
+[DPS 6.6M: エイム装備](https://roratorio-hub.github.io/ratorio/ro4/m/calcx.html?cx1cy1wtHmnilUlttJO.4E00cz11002wfRwxiqq3cz12.41j1cz130020jUiHL1cz14002EhToBpEum5cz15.4hK1cz16002yjUw9QD1rv2cz17002wjCgvdiT3cz18.3GjAJm4winh0cz19002EhgsRoBpP8cz1a002EhTxFCyk9bcz1b.4hM7cz1c.4hOacA1Z_1127456b89a3cA128c0cC1.ecD1.e41Ifaaaaaaaa5cK102.bcR2.41K3cW100dvx2001cZ163)
+
+[DPS 1.8M: エイム装備の上段をアルタイルへ換装](https://roratorio-hub.github.io/ratorio/ro4/m/calcx.html?cx1cy1wtHmnilUlttJO.4E00cz11003MfRwpVxarpCbcz12.41j1cz130030jTlDvGGcz14003YhTEHrmBxqeChm5cz15.4hK1cz16003OjUw9QDFA7CpDecz17003MjCgzrsSxrdfcz18.3-jAJm4whxbxhk4cz19003YhgcSvmcrppdrP8cz1a003YhTxnFBCtEABt9bcz1b.4hM7cz1c.4hOacA1Z_1127456b89a3cA128c0cC1.ecD1.e41Ifaaaaaaaa5cK102.bcM1.a7tkl1cR2.41K3cW10041cZ163)
 
 - [comet_star「自作ツールの宣伝も兼ねて・・・」](https://ro-mastodon.puyo.jp/@comet_star/112450473565201489)
