@@ -1,5 +1,6 @@
 - [EP20. ISGARD 死なない者](https://ragnarokonline.gungho.jp/special/episode/isgard2/)
 - [EP19. ISGARD 説話の地](https://ragnarokonline.gungho.jp/special/episode/isgard/)
 - [EP18. ILSION 賢者の遺産](https://ragnarokonline.gungho.jp/special/episode/ilusion2/)
-- [EP17. テラグローリア](https://ragnarokonline.gungho.jp/gameguide/episode/terra-gloria.html)
-- [EP16. 七王家とユミルの心臓](https://ragnarokonline.gungho.jp/special/episode/banquet-for-heroes/)
+- [EP17. ILSION 禁忌の楽園](https://ragnarokonline.gungho.jp/special/episode/ilusion/)
+- [EP16. テラグローリア](https://ragnarokonline.gungho.jp/gameguide/episode/terra-gloria.html)
+- [EP15. 七王家とユミルの心臓](https://ragnarokonline.gungho.jp/special/episode/banquet-for-heroes/)
