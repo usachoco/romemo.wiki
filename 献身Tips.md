@@ -7,9 +7,10 @@
 |![](https://github.com/user-attachments/assets/a543bf93-f8d5-4cbf-8faa-36eedc5e7ff0)|ホーリーシールド||||
 |![](https://github.com/user-attachments/assets/228e3d23-1380-40e6-bf9a-579d4d33a7f9)|リフレクトシールド||||
 |![](https://github.com/user-attachments/assets/ea245356-c77d-450d-bd8d-8f49c079c789)|プレスティージ||||
-|![](https://github.com/user-attachments/assets/e16a73f8-796d-4558-accd-44bf7cbb7b6b)|インスピレーション|||有効期限があるバフを消去する|
+|![](https://github.com/user-attachments/assets/e16a73f8-796d-4558-accd-44bf7cbb7b6b)|インスピレーション|40||有効期限があるバフを消去する|
 |![](https://github.com/user-attachments/assets/cb4f1449-929f-4641-a0be-0a0ee1aebe9c)|ガーディアンシールド||||
 ||リバウンドシールド||||
 
-
- 
+- ディスペルされない限り[ガードスタンス]と[フォースオブヴァンガード]は触らない
+- バフ回しはインスピから始める
+- [プレスティージ]のCTは60秒なので毎回更新はできない
